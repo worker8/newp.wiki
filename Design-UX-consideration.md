@@ -3,6 +3,4 @@
    - when error
    - when loading
    - when loaded
-
-2. use pre-defined color
  
